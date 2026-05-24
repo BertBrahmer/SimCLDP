@@ -1,0 +1,9 @@
+# Visualisierung
+matplotlib>=3.8
+
+# Kern-Simulation — nur Python stdlib (math)
+
+# Web-Layer (später hinzufügen):
+# fastapi>=0.110
+# uvicorn[standard]>=0.29
+# numpy>=1.26          # für schnellere Integration
